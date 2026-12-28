@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: ui-rounded, "SF Pro Rounded", "Nunito", "Quicksand", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, sans-serif;
+  --color-parchment: #fbf4e4;
+  --color-parchment-deep: #efe2c6;
+  --color-ink: #3b312b;
+  --color-ink-soft: #6e5a4b;
+  --color-wood: #8e623d;
+  --color-gold: #e8a838;
+  --color-teal: #2f9e9b;
+  --color-sage: #58b358;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #c6e6f5;
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    overscroll-behavior: none;
+  }
+
+  button {
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  paint-order: stroke fill;
+  text-shadow:
+    0 2px 0 rgba(48, 36, 26, 0.72),
+    0 4px 10px rgba(32, 24, 18, 0.36);
+}
+
+.hud-card {
+  background-color: rgba(251, 244, 228, 0.94);
+  border: 2px solid #8e6d4e;
+  box-shadow:
+    0 4px 0 rgba(78, 56, 38, 0.32),
+    0 10px 24px rgba(30, 42, 48, 0.22);
+}
+
+.hud-button-primary {
+  background-color: #e8a838;
+  color: #362516;
+  border: 2px solid #7d4e1f;
+  box-shadow:
+    0 4px 0 #9f6722,
+    0 8px 18px rgba(45, 30, 14, 0.28);
+  transition: transform 110ms ease, background-color 110ms ease, box-shadow 110ms ease;
+}
+
+.hud-button-primary:hover {
+  background-color: #f2b74a;
+}
+
+.hud-button-primary:active {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 #9f6722,
+    0 3px 8px rgba(45, 30, 14, 0.22);
+}
+
+.hud-button-secondary {
+  background-color: rgba(251, 244, 228, 0.95);
+  color: #3b312b;
+  border: 2px solid #8e6d4e;
+  box-shadow:
+    0 3px 0 rgba(94, 68, 45, 0.45),
+    0 6px 14px rgba(26, 36, 40, 0.16);
+  transition: transform 110ms ease, background-color 110ms ease, box-shadow 110ms ease;
+}
+
+.hud-button-secondary:hover {
+  background-color: #fff9ec;
+}
+
+.hud-button-secondary:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 rgba(94, 68, 45, 0.45),
+    0 2px 6px rgba(26, 36, 40, 0.14);
+}

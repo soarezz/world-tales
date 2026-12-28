@@ -1,0 +1,6 @@
+{
+  "name": "Ilha Bruma",
+  "description": "Um jogo relaxante de exploração 3D em mundo aberto numa ilha misteriosa, com coleta de recursos e ciclo de dia e noite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
