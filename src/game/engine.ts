@@ -214,7 +214,9 @@ export function createIslandEngine(
   mountEl.appendChild(renderer.domElement);
 
   const urlLevelRaw = new URLSearchParams(window.location.search).get('level');
-  const initialLevel = urlLevelRaw !== null ? clampLevel(Number(urlLevelRaw)) : 0;
+  // A versão final inicia com todas as melhorias visuais ativas. As teclas 0–9
+  // continuam disponíveis para comparar cada etapa individualmente.
+  const initialLevel = urlLevelRaw !== null ? clampLevel(Number(urlLevelRaw)) : 9;
   const pipeline = createGraphicsPipeline(renderer, initW, initH, pixelRatio, initialLevel);
   let currentExposure = 0.98;
   const FIXED_DT = 1 / 60;
